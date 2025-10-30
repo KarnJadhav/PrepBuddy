@@ -35,7 +35,7 @@ export default function LandingPage() {
   return (
     <Box sx={{ minHeight: '100vh', bgcolor: '#f6f8fc'}}>
       <motion.div initial={{ opacity: 0, y: 40 }} whileInView={{ opacity: 1, y: 0 }} viewport={{ once: true }} transition={{ duration: 0.8 }}>
-        <Box sx={{ display: 'flex', alignItems: 'center', justifyContent: 'space-between', px: 4, py: 2 }}>
+        <Box sx={{ display: 'flex', alignItems: 'center', justifyContent: 'space-between', px: 4, py: 2, bgcolor: '#fff', boxShadow: '0 2px 8px 0 rgba(31,38,135,0.12)'}}>
           <Typography variant="h5" fontWeight={800} color="#6366f1">PrepBuddy</Typography>
           <Box>
             <Button color="primary" onClick={() => navigate('/login')}>Login</Button>
@@ -176,13 +176,17 @@ export default function LandingPage() {
       <Box sx={{ mt: 10 }} />
       <footer style={{
         width: '100%',
-        background: 'linear-gradient(90deg, #6366f1 0%, #a21caf 100%)',
+        background: 'linear-gradient(90deg, #929292ff 0%, #190036ff 100%)',
         color: '#fff',
+        fontFamily: 'Segoe UI, Tahoma, Geneva, Verdana, sans-serif',
         padding: '32px 0 16px 0',
+        bottom: 0,
+        marginBottom: 0,
         marginTop: 48,
         textAlign: 'center',
         fontSize: 16,
         letterSpacing: 0.5,
+        // position: 'relative',
         boxShadow: '0 -2px 12px 0 rgba(31,38,135,0.08)'
       }}>
         <div style={{ fontWeight: 700, fontSize: 20, marginBottom: 8 }}>PrepBuddy</div>
@@ -192,7 +196,7 @@ export default function LandingPage() {
           <a href="/register" style={{ color: '#fff', margin: '0 12px', textDecoration: 'underline', fontWeight: 500 }}>Register</a>
           <a href="/login" style={{ color: '#fff', margin: '0 12px', textDecoration: 'underline', fontWeight: 500 }}>Login</a>
         </div>
-        <div style={{ fontSize: 14, color: '#e0e7ff' }}>
+        <div style={{ fontSize: 14, color: '#ffffffff' }}>
           &copy; {new Date().getFullYear()} PrepBuddy. All rights reserved.
         </div>
       </footer>
