@@ -1,0 +1,35 @@
+/* Dashboard Custom Styles */
+.dashboard-header {
+  transition: box-shadow 0.3s;
+}
+.dashboard-header:hover {
+  box-shadow: 0 8px 32px 0 rgba(31,38,135,0.18);
+}
+.dashboard-welcome {
+  background: linear-gradient(90deg, #fc5c7d 0%, #6a82fb 100%);
+  animation: fadeIn 1s;
+}
+@keyframes fadeIn {
+  from { opacity: 0; }
+  to { opacity: 1; }
+}
+.dashboard-card {
+  transition: transform 0.2s, box-shadow 0.2s;
+}
+.dashboard-card:hover {
+  transform: translateY(-4px) scale(1.03);
+  box-shadow: 0 8px 32px 0 rgba(31,38,135,0.18);
+}
+.dashboard-section {
+  transition: box-shadow 0.2s;
+}
+.dashboard-section:hover {
+  box-shadow: 0 8px 32px 0 rgba(31,38,135,0.18);
+}
+.course-card {
+  transition: box-shadow 0.2s, transform 0.2s;
+}
+.course-card:hover {
+  box-shadow: 0 8px 32px 0 rgba(31,38,135,0.18);
+  transform: scale(1.02);
+}

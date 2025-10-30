@@ -1,0 +1,39 @@
+# Ignore node_modules folders
+
+node_modules
+client/node_modules/
+server/node_modules/
+
+
+# Ignore build output
+client/build/
+server/build/
+
+# Ignore environment files
+.env
+client/.env
+server/.env
+
+# Ignore log files
+*.log
+
+# Ignore OS-specific files
+.DS_Store
+Thumbs.db
+
+# Ignore VS Code settings
+.vscode/
+
+# Ignore coverage reports
+coverage/
+
+# Ignore npm debug files
+debug.log
+npm-debug.log
+
+# Ignore yarn error logs
+yarn-error.log
+
+# Ignore package-lock and yarn lock if you want (optional)
+# package-lock.json
+# yarn.lock
