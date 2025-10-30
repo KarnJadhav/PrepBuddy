@@ -33,7 +33,7 @@ const steps = [
 export default function LandingPage() {
   const navigate = useNavigate();
   return (
-    <Box sx={{ minHeight: '100vh', bgcolor: '#f6f8fc', pb: 8 }}>
+    <Box sx={{ minHeight: '100vh', bgcolor: '#f6f8fc'}}>
       <motion.div initial={{ opacity: 0, y: 40 }} whileInView={{ opacity: 1, y: 0 }} viewport={{ once: true }} transition={{ duration: 0.8 }}>
         <Box sx={{ display: 'flex', alignItems: 'center', justifyContent: 'space-between', px: 4, py: 2 }}>
           <Typography variant="h5" fontWeight={800} color="#6366f1">PrepBuddy</Typography>
